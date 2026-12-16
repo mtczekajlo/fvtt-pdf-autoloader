@@ -1,0 +1,6 @@
+{
+    "pdf-autoloader": {
+        "alwaysLoadPdf.Name": "Natychmiast wyświetlaj PDF",
+        "alwaysLoadPdf.Hint": "Gdy zaznaczone, PDF-y wyświetlają się natychmiast po wybraniu ich strony, dzięki czemu nie trzeba klikać przycisku 'Wczytaj PDF'."
+    }
+}

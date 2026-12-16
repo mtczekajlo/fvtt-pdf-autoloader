@@ -7,8 +7,10 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
 
     # Substitute the Manifest and Download URLs in the module.json
     - name: Substitute Manifest and Download Links For Versioned Ones
@@ -23,7 +25,7 @@ jobs:
         download: https://github.com/${{github.repository}}/releases/download/${{github.event.release.tag_name}}/module.zip
 
     # Create a zip file with all files required by the module to add to the release
-    - run: zip -r ./module.zip module.json README.md CHANGELOG.md LICENSE scripts/ languages/ systems/ templates/ style/ packs/ libs/
+    - run: zip -r ./module.zip module.json README.md CHANGELOG.md LICENSE scripts/ languages/ style/
 
     # Create a release for this specific version
     - name: Update Release with Files
