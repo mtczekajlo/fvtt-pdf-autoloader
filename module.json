@@ -2,7 +2,7 @@
   "id": "pdf-autoloader",
   "title": "PDF Autoloader",
   "description": "Automatically loads and displays PDFs in Journal PDF pages, removing the need to press the 'Load PDF' button.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371"
@@ -50,8 +50,8 @@
     }
   ],
   "url": "https://github.com/mtczekajlo/fvtt-pdf-autoloader",
-  "manifest": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/refs/heads/pdf-autoloading-only/module.json",
-  "download": "https://github.com/mtczekajlo/fvtt-pdf-autoloader/archive/refs/heads/pdf-autoloading-only.zip",
-  "license": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/archive/refs/heads/LICENSE",
-  "readme": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/archive/refs/heads/README.md"
+  "manifest": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/refs/heads/master/module.json",
+  "download": "https://github.com/mtczekajlo/fvtt-pdf-autoloader/archive/refs/heads/master.zip",
+  "license": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/refs/heads/master/LICENSE",
+  "readme": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/refs/heads/master/README.md"
 }
