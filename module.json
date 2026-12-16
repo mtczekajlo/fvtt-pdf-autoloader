@@ -1,13 +1,17 @@
 {
-  "id": "pdf-pager",
-  "title": "PDF Pager",
-  "description": "Allows automatically loading of PDFs, and addition of specific page numbers in document links.",
-  "version": "14.4.0",
+  "id": "pdf-autoloader",
+  "title": "PDF Autoloader",
+  "description": "Automatically loads and displays PDFs in Journal PDF pages, removing the need to press the 'Load PDF' button.",
+  "version": "0.1.0",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371"
   },
   "authors": [
+    {
+      "name": "mtczekajlo",
+      "url": "https://github.com/mtczekajlo"
+    },
     {
       "name": "Farling",
       "url": "https://github.com/farling42",
@@ -17,34 +21,8 @@
       "patreon": "amusingtime"
     }
   ],
-  "relationships": {
-    "requires": [
-      {
-        "id": "lib-wrapper",
-        "type": "module",
-        "manifest": "https://github.com/ruipin/fvtt-lib-wrapper/releases/latest/download/module.json"
-      }
-    ],
-    "recommends": [
-      {
-        "id": "color-picker",
-        "type": "module",
-        "manifest": "https://github.com/Larkinabout/fvtt-color-picker/releases/latest/download/module.json"
-      }
-    ]
-  },
   "esmodules": [
-    "scripts/pdf-init.mjs",
-    "scripts/pdf-config.mjs",
-    "scripts/pdf-actorsheet.mjs",
-    "scripts/pdf-databrowser.mjs",
-    "scripts/pdf-editable.mjs",
-    "scripts/pdf-itemsheet.mjs",
-    "scripts/pdf-linker.mjs",
-    "scripts/pdf-menu.mjs",
-    "scripts/pdf-pager.mjs",
-    "scripts/pdf-migrate.mjs",
-    "scripts/pdf-scenenotes.mjs"
+    "scripts/pdf-autoloader.mjs"
   ],
   "styles": [
     "style/style.css"
@@ -64,11 +42,16 @@
       "lang": "de",
       "name": "German",
       "path": "languages/de.json"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "languages/pl.json"
     }
   ],
-  "url": "https://github.com/farling42/fvtt-pdf-pager",
-  "manifest": "https://github.com/farling42/fvtt-pdf-pager/releases/latest/download/module.json",
-  "download": "https://github.com/farling42/fvtt-pdf-pager/releases/download/13.0.0/module.zip",
-  "license": "LICENSE",
-  "readme": "README.md"
+  "url": "https://github.com/mtczekajlo/fvtt-pdf-autoloader",
+  "manifest": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/refs/heads/pdf-autoloading-only/module.json",
+  "download": "https://github.com/mtczekajlo/fvtt-pdf-autoloader/archive/refs/heads/pdf-autoloading-only.zip",
+  "license": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/archive/refs/heads/LICENSE",
+  "readme": "https://raw.githubusercontent.com/mtczekajlo/fvtt-pdf-autoloader/archive/refs/heads/README.md"
 }
